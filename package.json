@@ -1,0 +1,24 @@
+{
+  "name": "whatsapp-complaint-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot untuk Layanan Komplain Customer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "customer-service",
+    "complaint-system"
+  ],
+  "author": "",
+  "license": "MIT"
+}
